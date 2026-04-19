@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chanchal Digital Studio - Book Photography Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <div class="logo">📸 Chanchal Digital Studio</div>
+      <a href="https://wa.me/918967693825" class="call-btn" target="_blank">
+        <span>📞</span> 8967693825
+      </a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Professional Photography Services</h1>
+    <p>Wedding | Pre-Wedding | Birthday | Events</p>
+    <button onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">Book Now</button>
+  </section>
+
+  <section class="container">
+    <h2>Select Your Package</h2>
+    <div class="packages">
+      <div class="pkg" onclick="selectPkg('Wedding Full Day', 30000)">
+        <div class="pkg-icon">💍</div>
+        <h3>Wedding Full Day</h3>
+        <p>Photo + Video + Album + Drone</p>
+        <div class="price">₹30,000</div>
+      </div>
+      <div class="pkg" onclick="selectPkg('Pre-Wedding', 10000)">
+        <div class="pkg-icon">❤️</div>
+        <h3>Pre-Wedding Shoot</h3>
+        <p>3 Hours + 2 Location + Edited</p>
+        <div class="price">₹10,000</div>
+      </div>
+      <div class="pkg" onclick="selectPkg('Birthday Party', 7000)">
+        <div class="pkg-icon">🎉</div>
+        <h3>Birthday / Event</h3>
+        <p>4 Hours + 250 Photos + Reel</p>
+        <div class="price">₹7,000</div>
+      </div>
+      <div class="pkg" onclick="selectPkg('Portfolio', 5000)">
+        <div class="pkg-icon">📷</div>
+        <h3>Portfolio Shoot</h3>
+        <p>Studio + 3 Outfit + 60 Photos</p>
+        <div class="price">₹5,000</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="container">
+    <h2>Book Your Slot</h2>
+    <div class="booking-box">
+      <div id="selectedPkg" class="selected-box">👆 Select a package first</div>
+
+      <form id="bookForm">
+        <input type="text" id="name" placeholder="Your Full Name *" required>
+        <input type="tel" id="mobile" placeholder="Your Mobile Number *" maxlength="10" required>
+        <div class="form-row">
+          <input type="date" id="date" required>
+          <input type="time" id="time">
+        </div>
+        <input type="text" id="location" placeholder="Event Location / Venue *" required>
+        <textarea id="msg" placeholder="Special requirements..." rows="3"></textarea>
+
+        <div class="advance-box">
+          <h4>💰 Advance Payment: <span id="advAmt">40%</span></h4>
+          <p>Book করতে <strong id="advPrice">₹0</strong> advance pay করুন</p>
+          <p class="note">বাকি টাকা event এর দিন দিতে হবে</p>
+        </div>
+
+        <button type="submit" class="submit-btn">Confirm Booking on WhatsApp</button>
+        <p class="wa-note">📱 Booking করলেই <strong>8967693825</strong> নম্বরে notification যাবে</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="contact-info">
+    <div class="info-wrap">
+      <h3>📞 Direct Contact</h3>
+      <a href="tel:8967693825" class="big-num">8967693825</a>
+      <p>Call বা WhatsApp করুন যেকোনো সময়</p>
+      <a href="https://wa.me/918967693825" class="wa-chat-btn" target="_blank">Chat on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Scrolling Gallery -->
+  <div class="gallery-bar">
+    <div class="scroll-text">✨ Our Recent Work ✨</div>
+    <div class="photo-scroll">
+      <div class="photo-track">
+        <img src="DSC_9695.jpg" alt="Wedding">
+        <img src="DSC_2703.JPG" alt="PreWedding">
+        <img src="DSC_9711.jpg" alt="Birthday">
+        <img src="DSC_0394.JPG" alt="Event">
+        <img src="DSC_1139.JPG" alt="Portfolio">
+        <img src="DSC_5604.JPG" alt="Couple">
+        <!-- Duplicate for smooth loop -->
+        <img src="DSC_8963.JPG" alt="Wedding">
+        <img src="DSC_7973.JPG" alt="PreWedding">
+        <img src="DSC_3400.JPG" alt="Birthday">
+        <img src="DSC_0145.JPG" alt="Event">
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer>
+    <p>&copy; 2026 Subhajit Karmakar</p>
+    <p>📞 8016562958 | 40% Advance Required</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
